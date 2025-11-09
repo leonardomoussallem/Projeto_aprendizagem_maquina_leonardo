@@ -1,0 +1,4 @@
+,Accuracy,Precision,Recall,F1
+Random Forest,0.9488,0.9452,0.9079,0.9262
+SVM,0.8349,0.7914,0.7237,0.756
+Logistic Regression,0.8163,0.7417,0.7368,0.7393
